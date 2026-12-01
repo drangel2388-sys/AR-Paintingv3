@@ -1,0 +1,2 @@
+# Launch checklist
+Preview is deliberately noindex and robots-disallowed. Before public launch: confirm service coverage and business contact details, license and insurance claims if any; replace illustrative images with approved actual project photos; add verified reviews; connect and test an estimate submission endpoint with privacy notice and spam protection; confirm final domain, add canonical URLs, sitemap and accurate LocalBusiness structured data, enable indexing, submit sitemap to Google Search Console. Do not publish placeholder project claims.
