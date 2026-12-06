@@ -2,3 +2,6 @@
 .nav-phone{white-space:nowrap;font-weight:600}nav{gap:18px}header{padding-inline:4%}@media(max-width:1100px){header{flex-wrap:wrap}.menu{display:block;background:none;border:1px solid var(--line);padding:9px 15px}nav{display:none;width:100%;flex-direction:column;align-items:flex-start}nav.open{display:flex}}
 /* Preserve the complete original wood-finishing photograph within existing frames. */
 .service img[src="ar-wood-finishing-original.jpg"],.hero img[src="ar-wood-finishing-original.jpg"]{object-fit:contain;object-position:center;background:var(--cream)}
+
+/* New documentary photographs: unchanged frame geometry; no crop. */
+img.project-photo{object-fit:contain!important;object-position:center;background:var(--cream)}.service figure:has(.project-photo),.work figure:has(.project-photo){background:var(--cream)}
