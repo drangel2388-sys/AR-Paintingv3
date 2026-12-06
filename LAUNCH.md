@@ -1,2 +1,2 @@
-# Launch checklist
-Preview is deliberately noindex and robots-disallowed. Before public launch: confirm service coverage and business contact details, license and insurance claims if any; replace illustrative images with approved actual project photos; add verified reviews; connect and test an estimate submission endpoint with privacy notice and spam protection; confirm final domain, add canonical URLs, sitemap and accurate LocalBusiness structured data, enable indexing, submit sitemap to Google Search Console. Do not publish placeholder project claims.
+# Photo review checklist
+All 19 approved photographs included. The pressure-washing and wood-room pairs are project views, not claimed transformations, pending confirmation. The preview is noindex. Before production release: review mobile and desktop, confirm remaining comparison labels, verify email receipt from the estimate form, check reviews, canonical URLs, sitemap and structured data.
