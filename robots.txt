@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://arpainting808.com/sitemap.xml

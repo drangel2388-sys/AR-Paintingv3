@@ -1,1 +1,0 @@
-const menu=document.querySelector('.menu');if(menu){menu.addEventListener('click',()=>{const open=document.querySelector('#nav').classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});}const form=document.querySelector('#estimate');if(form){form.addEventListener('submit',()=>{document.querySelector('#form-status').textContent='Submitting your request…';});}
