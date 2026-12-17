@@ -5,3 +5,7 @@
 
 /* New documentary photographs: unchanged frame geometry; no crop. */
 img.project-photo{object-fit:contain!important;object-position:center;background:var(--cream)}.service figure:has(.project-photo),.work figure:has(.project-photo){background:var(--cream)}
+
+footer .social-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+footer .social-links a:not(.brand){display:grid;place-items:center;width:44px;height:44px;margin:0;color:var(--accent);border:1px solid var(--line);border-radius:50%}
+footer .social-links a:is(:hover,:focus-visible){background:var(--accent);color:var(--paper)}
